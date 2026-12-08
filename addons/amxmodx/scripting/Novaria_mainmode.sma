@@ -91,7 +91,7 @@ new g_iNovariaTemaAktif = 1;
 
 LoadNovariaTemaLocal()
 {
-	new hVault = nvault_open("rezpvault11");
+	new hVault = nvault_open("zmvault1");
 	if (hVault == -1)
 		return;
 
@@ -110,10 +110,6 @@ LoadNovariaTemaLocal()
 	nvault_close(hVault);
 }
 
-// KALDIRILDI: bu eklentinin kendi rol/tag sistemi (szFlagConnectControll,
-// IP_IDszString, szChatTagFormat) mainmenu'deki role/dil sistemiyle cakisiyordu
-// (say/say_team'i yakalayip PLUGIN_HANDLED donduruyordu). Rol/tag artik
-// sadece mainmenu (Novaria_zemainmenu.sma) tarafindan yonetiliyor.
 native coin_get_user(IP_IDs);
 native get_user_level(IP_IDs);
 native zp_open_zclass_menu(id);
@@ -122,8 +118,7 @@ native zp_open_zclass_menu(id);
  [Constants, Offsets, Macros]
 =================================================================================*/
 
-// Plugin Version
-new const PLUGIN_VERSION[] = ""
+new const PLUGIN_VERSION[] = "0.6"
 
 // Customization file sections
 enum
